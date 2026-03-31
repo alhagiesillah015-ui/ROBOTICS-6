@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: s;
+}
+
+.Container{
+    width: 100%;
+    height: 100vh;
+    background: radial-gradient(#0076 ,#0079 );
+    overflow: hidden;
+}
+
+header{
+    padding: .8rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Logo{
+    width: 80px;
+    height: 80px;
+    border: 1px solid purple;
+    border-radius:75%;
+}
+
+.Logo img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+ul{
+    display: flex;
+    gap: 2rem;
+}
+
+li a{
+    list-style: none;
+    font-size: 1.4rem;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition:ease 0.3s;
+}
+
+li a:hover{
+    color: aqua;
+}
+
+button{
+    background-color:#0079;
+    padding: .7rem 2rem;
+    font-size: .8rem;
+    border-radius: 2rem;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover{
+    box-shadow: 0 4px 5px cadetblue;
+}
+
+.hero{
+    padding: .7rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.content{
+    width: 50%;
+    padding: .8rem 2rem;
+}
+
+h2{
+    font-size: 1rem;
+    color: #fff;
+    font-weight: bold;
+}
+
+span{
+ color: goldenrod;
+}
+
+p{
+  color: #fff;
+  font-size: .6rem;
+  line-height: 1.5;
+  letter-spacing: .5;
+  font-weight: bold;
+  margin-top: 2px;
+}
+.btn{
+    padding:.8rem 2rem;
+    display: flex;
+    gap: 2rem;
+}
+
+.btn button{
+   background-color: rebeccapurple;
+   padding: .7rem;
+   border: none;
+   font-size: .8rem;
+   color: #fff;
+   cursor: pointer;
+}
+
+button:hover{
+    box-shadow: 0 5px 10px cornflowerblue;
+    color:ghostwhite;
+}
+
+i img{
+    width: 40px;
+    height:40px;
+    border-radius: 50%;
+    border: 1px solid lightgray  ;
+    background-color: lightgrey;
+    cursor: pointer;
+    border: none;
+}
+
+
+.Robotics{
+    width: 400px;
+    height: 400px;
+    background: url(image/pngtree-artificial-intelligence-and-technology-transforming-office-work-robotic-laptop-digital-paper-ai-generated-documents-and-automated-hand-photo-image_51913476.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
